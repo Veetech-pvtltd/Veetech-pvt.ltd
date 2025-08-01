@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Veetech Pvt. Ltd.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background-color: #1f2937;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+    .hero {
+      padding: 80px 40px;
+      text-align: center;
+      background: linear-gradient(to right, #6366f1, #3b82f6);
+      color: white;
+    }
+    .hero h2 {
+      font-size: 48px;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-top: 15px;
+    }
+    .section {
+      padding: 60px 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .section h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #1f2937;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Veetech Pvt. Ltd.</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to Veetech Pvt. Ltd.</h2>
+    <p>Empowering the future through code and creativity</p>
+  </section>
+
+  <section class="section" id="services">
+    <h3>Our Services</h3>
+    <div class="cards">
+      <div class="card">
+        <h4>Web Development</h4>
+        <p>Modern, responsive websites built with HTML, CSS, JavaScript, and React.</p>
+      </div>
+      <div class="card">
+        <h4>App Development</h4>
+        <p>Custom Android & iOS apps designed for performance and scalability.</p>
+      </div>
+      <div class="card">
+        <h4>Software Solutions</h4>
+        <p>Enterprise-grade software tailored to your business needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <h3>Recent Projects</h3>
+    <div class="cards">
+      <div class="card">
+        <h4>CodeCamp Platform</h4>
+        <p>An online learning platform for beginner to advanced coders.</p>
+      </div>
+      <div class="card">
+        <h4>SmartBiz ERP</h4>
+        <p>All-in-one ERP solution for small businesses and startups.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h3>Contact Us</h3>
+    <p style="text-align: center;">Email: contact@veetech.in | Phone: +91 98765 43210</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Veetech Pvt. Ltd. | Founded by Prince Yadav</p>
+  </footer>
+
+</body>
+</html>
